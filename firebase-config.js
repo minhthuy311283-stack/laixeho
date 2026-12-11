@@ -1,12 +1,10 @@
-// Dán cấu hình Firebase của bạn vào đây (lấy ở Project settings > Your apps > Web app)
 const FIREBASE_CONFIG = {
-  apiKey: "DAN_VAO_DAY",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyBLo5XLngfI5CIq7KvLiqXXpNmkguEeS18",
+  authDomain: "lai-xe-ho-nam-dinh.firebaseapp.com",
+  projectId: "lai-xe-ho-nam-dinh",
+  storageBucket: "lai-xe-ho-nam-dinh.firebasestorage.app",
+  messagingSenderId: "138460992311",
+  appId: "1:138460992311:web:bf02ab5a329a9cc53b40b2"
 };
 
-// Mã dùng để vào màn hình duyệt tài xế. Hãy đổi thành mã riêng của bạn.
-const ADMIN_PIN = "DOI_MA_NAY";
+const ADMIN_PIN = "555619";
